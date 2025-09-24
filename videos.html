@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoriais em Vídeo - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link active" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Page Header -->
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-play-btn me-3" style="font-size: 2.5rem; color: var(--primary-color);"></i>
+                        <div>
+                            <h1 class="mb-1">Tutoriais em Vídeo</h1>
+                            <p class="text-muted mb-0">Aprenda visualmente com nossos tutoriais passo a passo</p>
+                        </div>
+                    </div>
+
+                    <!-- Filter Tabs -->
+                    <ul class="nav nav-pills mb-4" id="videoTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="all-tab" data-bs-toggle="pill" data-bs-target="#all" type="button" role="tab" aria-controls="all" aria-selected="true">
+                                Todos os Vídeos
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="setup-tab" data-bs-toggle="pill" data-bs-target="#setup" type="button" role="tab" aria-controls="setup" aria-selected="false">
+                                Configuração
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="clients-tab" data-bs-toggle="pill" data-bs-target="#clients" type="button" role="tab" aria-controls="clients" aria-selected="false">
+                                Clientes
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="platforms-tab" data-bs-toggle="pill" data-bs-target="#platforms" type="button" role="tab" aria-controls="platforms" aria-selected="false">
+                                Plataformas
+                            </button>
+                        </li>
+                    </ul>
+
+                    <!-- Video Content -->
+                    <div class="tab-content" id="videoTabContent">
+                        <!-- All Videos -->
+                        <div class="tab-pane fade show active" id="all" role="tabpanel" aria-labelledby="all-tab">
+                            <div class="row g-4" id="allVideos">
+                                <!-- Videos will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <!-- Setup Videos -->
+                        <div class="tab-pane fade" id="setup" role="tabpanel" aria-labelledby="setup-tab">
+                            <div class="row g-4" id="setupVideos">
+                                <!-- Setup videos will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <!-- Client Videos -->
+                        <div class="tab-pane fade" id="clients" role="tabpanel" aria-labelledby="clients-tab">
+                            <div class="row g-4" id="clientVideos">
+                                <!-- Client videos will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <!-- Platform Videos -->
+                        <div class="tab-pane fade" id="platforms" role="tabpanel" aria-labelledby="platforms-tab">
+                            <div class="row g-4" id="platformVideos">
+                                <!-- Platform videos will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Getting Started Section -->
+                    <div class="mt-5">
+                        <h3 class="mb-4">Começando do Zero?</h3>
+                        <div class="alert alert-info">
+                            <i class="bi bi-lightbulb me-2"></i>
+                            <strong>Recomendação:</strong> Se você é novo na plataforma, comece assistindo aos vídeos de "Configuração" na ordem sugerida para ter a melhor experiência.
+                        </div>
+                        
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <div class="badge bg-primary mb-2">1</div>
+                                        <h6>Configurar Conta</h6>
+                                        <p class="card-text small">Configure sua conta e perfil</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <div class="badge bg-primary mb-2">2</div>
+                                        <h6>Adicionar Cliente</h6>
+                                        <p class="card-text small">Crie seu primeiro cliente</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <div class="badge bg-primary mb-2">3</div>
+                                        <h6>Conectar Plataformas</h6>
+                                        <p class="card-text small">Integre suas redes sociais</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="videoModalLabel">Título do Vídeo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <div id="videoPlayer" class="d-flex align-items-center justify-content-center bg-dark text-white">
+                            <div class="text-center">
+                                <i class="bi bi-play-circle" style="font-size: 4rem;"></i>
+                                <p class="mt-2">Player de vídeo seria carregado aqui</p>
+                                <small class="text-muted">Em uma implementação real, você integraria com YouTube, Vimeo ou outro player</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-3">
+                        <p id="videoDescription">Descrição do vídeo apareceria aqui.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Video data
+        const videos = [
+            {
+                id: 'configurar-conta-video',
+                title: 'Como configurar sua conta',
+                description: 'Tutorial completo para configurar sua conta pela primeira vez no ho.ko AI.nalytics.',
+                duration: '5:30',
+                category: 'setup',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'tour-plataforma-video',
+                title: 'Tour pela plataforma',
+                description: 'Conheça todas as funcionalidades e navegue pela interface da plataforma.',
+                duration: '8:15',
+                category: 'setup',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'criar-cliente-video',
+                title: 'Criando seu primeiro cliente',
+                description: 'Aprenda como adicionar e configurar um novo cliente na plataforma.',
+                duration: '4:20',
+                category: 'clients',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'gerenciar-clientes-video',
+                title: 'Gerenciando múltiplos clientes',
+                description: 'Dicas para organizar e gerenciar vários clientes de forma eficiente.',
+                duration: '6:45',
+                category: 'clients',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'conectar-facebook-video',
+                title: 'Conectando Facebook',
+                description: 'Passo a passo para conectar sua página do Facebook e começar a analisar métricas.',
+                duration: '3:50',
+                category: 'platforms',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'conectar-instagram-video',
+                title: 'Conectando Instagram',
+                description: 'Como integrar sua conta do Instagram Business com a plataforma.',
+                duration: '4:10',
+                category: 'platforms',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'google-analytics-video',
+                title: 'Integrando Google Analytics',
+                description: 'Configure a integração com Google Analytics 4 para análises completas.',
+                duration: '7:25',
+                category: 'platforms',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'linkedin-video',
+                title: 'Conectando LinkedIn Business',
+                description: 'Integre sua página empresarial do LinkedIn para monitorar performance.',
+                duration: '5:15',
+                category: 'platforms',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            },
+            {
+                id: 'youtube-video',
+                title: 'Conectando canal do YouTube',
+                description: 'Como conectar seu canal do YouTube e analisar métricas de vídeos.',
+                duration: '4:35',
+                category: 'platforms',
+                thumbnail: '/placeholder.svg?height=200&width=300',
+                videoUrl: '#'
+            }
+        ];
+
+        // Create video card HTML
+        function createVideoCard(video) {
+            return `
+                <div class="col-md-6 col-lg-4">
+                    <div class="card video-card h-100" onclick="openVideo('${video.id}')">
+                        <div class="video-thumbnail">
+                            <img src="${video.thumbnail}" alt="${video.title}" class="card-img-top" style="height: 200px; object-fit: cover;">
+                            <div class="position-absolute top-50 start-50 translate-middle">
+                                <i class="bi bi-play-circle-fill text-white" style="font-size: 3rem; opacity: 0.9;"></i>
+                            </div>
+                            <div class="position-absolute bottom-0 end-0 m-2">
+                                <span class="badge bg-dark">${video.duration}</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">${video.title}</h5>
+                            <p class="card-text">${video.description}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Load videos by category
+        function loadVideosByCategory(category, containerId) {
+            const container = document.getElementById(containerId);
+            const filteredVideos = category === 'all' ? videos : videos.filter(v => v.category === category);
+            
+            container.innerHTML = '';
+            filteredVideos.forEach(video => {
+                container.innerHTML += createVideoCard(video);
+            });
+        }
+
+        // Open video modal
+        function openVideo(videoId) {
+            const video = videos.find(v => v.id === videoId);
+            if (!video) return;
+
+            document.getElementById('videoModalLabel').textContent = video.title;
+            document.getElementById('videoDescription').textContent = video.description;
+            
+            // In a real implementation, you would load the actual video here
+            // For now, we just show a placeholder
+            
+            const modal = new bootstrap.Modal(document.getElementById('videoModal'));
+            modal.show();
+        }
+
+        // Initialize page
+        function initializePage() {
+            // Load all videos initially
+            loadVideosByCategory('all', 'allVideos');
+            loadVideosByCategory('setup', 'setupVideos');
+            loadVideosByCategory('clients', 'clientVideos');
+            loadVideosByCategory('platforms', 'platformVideos');
+        }
+
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', initializePage);
+    </script>
+</body>
+</html>

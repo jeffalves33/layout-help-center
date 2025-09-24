@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigo - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Breadcrumb -->
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb" id="breadcrumbNav">
+                            <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                            <li class="breadcrumb-item"><a href="#" id="categoryLink">Categoria</a></li>
+                            <li class="breadcrumb-item active" aria-current="page" id="articleBreadcrumb">Artigo</li>
+                        </ol>
+                    </nav>
+
+                    <!-- Article Header -->
+                    <div class="article-header">
+                        <h1 id="articleTitle">Como configurar sua conta pela primeira vez</h1>
+                        <div class="article-meta d-flex flex-wrap gap-3 mt-3">
+                            <span><i class="bi bi-clock me-1"></i><span id="readTime">5 min</span> de leitura</span>
+                            <span><i class="bi bi-tag me-1"></i><span id="articleCategory">Primeiros Passos</span></span>
+                            <span><i class="bi bi-calendar me-1"></i>Atualizado em <span id="lastUpdated">15 de Janeiro, 2024</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Article Content -->
+                    <div class="article-content" id="articleContent">
+                        <!-- Content will be loaded dynamically -->
+                    </div>
+
+                    <!-- Platform Connection Links (for integration articles) -->
+                    <div class="platform-links mt-4 d-none" id="platformLinks">
+                        <h4>Links Úteis</h4>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-facebook text-primary mb-2" style="font-size: 2rem;"></i>
+                                        <h6>Facebook Business</h6>
+                                        <a href="https://business.facebook.com" target="_blank" class="btn btn-sm btn-outline-primary">Acessar</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-google text-danger mb-2" style="font-size: 2rem;"></i>
+                                        <h6>Google Analytics</h6>
+                                        <a href="https://analytics.google.com" target="_blank" class="btn btn-sm btn-outline-primary">Acessar</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Section -->
+                    <div class="feedback-section">
+                        <h4>Este artigo foi útil?</h4>
+                        <p class="text-muted">Sua opinião nos ajuda a melhorar o conteúdo.</p>
+                        <div class="d-flex gap-3 justify-content-center">
+                            <button class="btn btn-success" onclick="submitFeedback('yes')">
+                                <i class="bi bi-hand-thumbs-up me-2"></i>Sim, foi útil
+                            </button>
+                            <button class="btn btn-outline-secondary" onclick="submitFeedback('no')">
+                                <i class="bi bi-hand-thumbs-down me-2"></i>Não foi útil
+                            </button>
+                        </div>
+                        <div class="mt-3 d-none" id="feedbackThanks">
+                            <div class="alert alert-success text-center">
+                                <i class="bi bi-check-circle me-2"></i>Obrigado pelo seu feedback!
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Related Articles -->
+                    <div class="mt-5">
+                        <h3 class="mb-4">Artigos Relacionados</h3>
+                        <div class="row g-3" id="relatedArticles">
+                            <!-- Related articles will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Article data
+        const articles = {
+            'configurar-conta': {
+                title: 'Como configurar sua conta pela primeira vez',
+                category: 'Primeiros Passos',
+                categoryKey: 'primeiros-passos',
+                readTime: '5 min',
+                lastUpdated: '15 de Janeiro, 2024',
+                showPlatformLinks: false,
+                content: `
+                    <p class="lead">Bem-vindo ao ho.ko AI.nalytics! Este guia irá ajudá-lo a configurar sua conta e começar a usar nossa plataforma de análise de dados.</p>
+                    
+                    <h2>Antes de começar</h2>
+                    <p>Certifique-se de ter em mãos:</p>
+                    <ul>
+                        <li>Seu email de cadastro</li>
+                        <li>Uma senha segura</li>
+                        <li>Informações básicas da sua empresa</li>
+                    </ul>
+
+                    <h2>Passo a passo</h2>
+                    <ol class="step-list">
+                        <li>
+                            <h5>Acesse a página de cadastro</h5>
+                            <p>Vá para <strong>app.hoko-analytics.com/register</strong> e clique em "Criar conta".</p>
+                        </li>
+                        <li>
+                            <h5>Preencha seus dados</h5>
+                            <p>Insira seu nome completo, email e crie uma senha segura. Recomendamos usar pelo menos 8 caracteres com letras, números e símbolos.</p>
+                        </li>
+                        <li>
+                            <h5>Confirme seu email</h5>
+                            <p>Verifique sua caixa de entrada e clique no link de confirmação que enviamos. Não esqueça de verificar a pasta de spam!</p>
+                        </li>
+                        <li>
+                            <h5>Complete seu perfil</h5>
+                            <p>Adicione informações sobre sua empresa, como nome, segmento e tamanho. Isso nos ajuda a personalizar sua experiência.</p>
+                        </li>
+                        <li>
+                            <h5>Faça seu primeiro login</h5>
+                            <p>Use suas credenciais para acessar o dashboard e começar a explorar a plataforma.</p>
+                        </li>
+                    </ol>
+
+                    <div class="alert alert-info">
+                        <i class="bi bi-info-circle me-2"></i>
+                        <strong>Dica:</strong> Após o primeiro login, recomendamos fazer o tour pela plataforma para conhecer todas as funcionalidades disponíveis.
+                    </div>
+
+                    <h2>Próximos passos</h2>
+                    <p>Agora que sua conta está configurada, você pode:</p>
+                    <ul>
+                        <li><a href="article.html?id=primeiro-login">Fazer seu primeiro login</a></li>
+                        <li><a href="article.html?id=tour-plataforma">Conhecer a plataforma</a></li>
+                        <li><a href="article.html?id=criar-cliente">Adicionar seu primeiro cliente</a></li>
+                    </ul>
+                `
+            },
+            'conectar-facebook': {
+                title: 'Conectando sua página do Facebook',
+                category: 'Conexões de Plataformas',
+                categoryKey: 'conexoes',
+                readTime: '3 min',
+                lastUpdated: '12 de Janeiro, 2024',
+                showPlatformLinks: true,
+                content: `
+                    <p class="lead">Conecte sua página do Facebook ao ho.ko AI.nalytics para analisar métricas de engajamento, alcance e performance das suas publicações.</p>
+                    
+                    <h2>Requisitos</h2>
+                    <div class="alert alert-warning">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        <strong>Importante:</strong> Você precisa ser administrador da página do Facebook que deseja conectar.
+                    </div>
+
+                    <h2>Como conectar</h2>
+                    <ol class="step-list">
+                        <li>
+                            <h5>Acesse a seção Conexões</h5>
+                            <p>No menu lateral, clique em "Conexões de Plataformas" e depois em "Facebook".</p>
+                        </li>
+                        <li>
+                            <h5>Clique em "Conectar Facebook"</h5>
+                            <p>Você será redirecionado para a página de autorização do Facebook.</p>
+                        </li>
+                        <li>
+                            <h5>Faça login no Facebook</h5>
+                            <p>Use suas credenciais do Facebook para fazer login, se ainda não estiver logado.</p>
+                        </li>
+                        <li>
+                            <h5>Autorize as permissões</h5>
+                            <p>Clique em "Continuar" para autorizar o ho.ko AI.nalytics a acessar os dados da sua página.</p>
+                        </li>
+                        <li>
+                            <h5>Selecione suas páginas</h5>
+                            <p>Escolha quais páginas do Facebook você deseja conectar à plataforma.</p>
+                        </li>
+                    </ol>
+
+                    <h2>Métricas disponíveis</h2>
+                    <p>Após a conexão, você terá acesso às seguintes métricas:</p>
+                    <ul>
+                        <li><strong>Alcance:</strong> Número de pessoas que viram suas publicações</li>
+                        <li><strong>Engajamento:</strong> Curtidas, comentários, compartilhamentos</li>
+                        <li><strong>Impressões:</strong> Quantas vezes suas publicações foram exibidas</li>
+                        <li><strong>Cliques em links:</strong> Tráfego direcionado para seu site</li>
+                    </ul>
+
+                    <div class="alert alert-success">
+                        <i class="bi bi-check-circle me-2"></i>
+                        <strong>Sucesso!</strong> Sua página do Facebook está conectada. Os dados começarão a aparecer no dashboard em alguns minutos.
+                    </div>
+                `
+            },
+            'criar-cliente': {
+                title: 'Como criar e configurar um novo cliente',
+                category: 'Clientes',
+                categoryKey: 'clientes',
+                readTime: '4 min',
+                lastUpdated: '10 de Janeiro, 2024',
+                showPlatformLinks: false,
+                content: `
+                    <p class="lead">Aprenda como adicionar um novo cliente à sua conta e configurar suas informações básicas para começar a monitorar suas métricas.</p>
+                    
+                    <h2>Acessando a gestão de clientes</h2>
+                    <ol class="step-list">
+                        <li>
+                            <h5>Navegue até Clientes</h5>
+                            <p>No menu lateral, clique em "Clientes" para acessar a área de gestão.</p>
+                        </li>
+                        <li>
+                            <h5>Clique em "Novo Cliente"</h5>
+                            <p>No canto superior direito da tela, clique no botão "Novo Cliente" ou no ícone de "+".</p>
+                        </li>
+                    </ol>
+
+                    <h2>Preenchendo as informações</h2>
+                    <ol class="step-list">
+                        <li>
+                            <h5>Informações básicas</h5>
+                            <p>Preencha os campos obrigatórios:</p>
+                            <ul>
+                                <li><strong>Nome do cliente:</strong> Nome da empresa ou pessoa</li>
+                                <li><strong>Email de contato:</strong> Email principal para comunicação</li>
+                                <li><strong>Segmento:</strong> Área de atuação do cliente</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <h5>Configurações avançadas (opcional)</h5>
+                            <p>Configure opções adicionais:</p>
+                            <ul>
+                                <li><strong>Fuso horário:</strong> Para relatórios precisos</li>
+                                <li><strong>Moeda:</strong> Para métricas financeiras</li>
+                                <li><strong>Tags:</strong> Para organização e filtros</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <h5>Salvar cliente</h5>
+                            <p>Clique em "Salvar" para criar o cliente. Você será redirecionado para a página do cliente.</p>
+                        </li>
+                    </ol>
+
+                    <h2>Próximos passos</h2>
+                    <p>Após criar o cliente, você pode:</p>
+                    <ul>
+                        <li><a href="article.html?id=conectar-facebook">Conectar as redes sociais do cliente</a></li>
+                        <li><a href="article.html?id=conectar-google-analytics">Integrar com Google Analytics</a></li>
+                        <li><a href="article.html?id=dashboard-metricas">Configurar o dashboard de métricas</a></li>
+                    </ul>
+
+                    <div class="alert alert-info">
+                        <i class="bi bi-lightbulb me-2"></i>
+                        <strong>Dica:</strong> Use tags para organizar seus clientes por tipo, tamanho ou qualquer critério que faça sentido para seu negócio.
+                    </div>
+                `
+            }
+        };
+
+        // Get article ID from URL parameter
+        function getArticleFromURL() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('id') || 'configurar-conta';
+        }
+
+        // Load article content
+        function loadArticle() {
+            const articleId = getArticleFromURL();
+            const article = articles[articleId];
+            
+            if (!article) {
+                // Default to configurar-conta if article not found
+                window.location.href = 'article.html?id=configurar-conta';
+                return;
+            }
+
+            // Update page title
+            document.title = `${article.title} - ho.ko AI.nalytics`;
+            
+            // Update breadcrumb
+            document.getElementById('categoryLink').textContent = article.category;
+            document.getElementById('categoryLink').href = `category.html?cat=${article.categoryKey}`;
+            document.getElementById('articleBreadcrumb').textContent = article.title;
+            
+            // Update article header
+            document.getElementById('articleTitle').textContent = article.title;
+            document.getElementById('readTime').textContent = article.readTime;
+            document.getElementById('articleCategory').textContent = article.category;
+            document.getElementById('lastUpdated').textContent = article.lastUpdated;
+            
+            // Load article content
+            document.getElementById('articleContent').innerHTML = article.content;
+            
+            // Show platform links if needed
+            if (article.showPlatformLinks) {
+                document.getElementById('platformLinks').classList.remove('d-none');
+            }
+            
+            // Load related articles
+            loadRelatedArticles(article.categoryKey, articleId);
+        }
+
+        // Load related articles
+        function loadRelatedArticles(categoryKey, currentArticleId) {
+            const relatedContainer = document.getElementById('relatedArticles');
+            relatedContainer.innerHTML = '';
+            
+            // Get other articles from the same category
+            const relatedArticles = Object.entries(articles)
+                .filter(([id, article]) => article.categoryKey === categoryKey && id !== currentArticleId)
+                .slice(0, 3);
+            
+            relatedArticles.forEach(([id, article]) => {
+                const articleCard = `
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h6 class="card-title">
+                                    <a href="article.html?id=${id}" class="text-decoration-none">
+                                        ${article.title}
+                                    </a>
+                                </h6>
+                                <small class="text-muted">${article.readTime} de leitura</small>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                relatedContainer.innerHTML += articleCard;
+            });
+        }
+
+        // Submit feedback
+        function submitFeedback(type) {
+            // Hide feedback buttons
+            document.querySelector('.feedback-section .d-flex').style.display = 'none';
+            
+            // Show thank you message
+            document.getElementById('feedbackThanks').classList.remove('d-none');
+            
+            // In a real application, you would send this data to your backend
+            console.log(`Feedback submitted: ${type} for article ${getArticleFromURL()}`);
+        }
+
+        // Load article when page loads
+        document.addEventListener('DOMContentLoaded', loadArticle);
+    </script>
+</body>
+</html>

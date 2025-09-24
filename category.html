@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoria - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Breadcrumb -->
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                            <li class="breadcrumb-item active" aria-current="page" id="categoryName">Categoria</li>
+                        </ol>
+                    </nav>
+
+                    <!-- Category Header -->
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-play-circle me-3" style="font-size: 2.5rem; color: var(--primary-color);" id="categoryIcon"></i>
+                        <div>
+                            <h1 class="mb-1" id="categoryTitle">Primeiros Passos</h1>
+                            <p class="text-muted mb-0" id="categoryDescription">Configure sua conta e comece a usar a plataforma rapidamente.</p>
+                        </div>
+                    </div>
+
+                    <!-- Articles List -->
+                    <div class="row g-4" id="articlesList">
+                        <!-- Articles will be populated by JavaScript based on category -->
+                    </div>
+
+                    <!-- Related Categories -->
+                    <div class="mt-5">
+                        <h3 class="mb-4">Categorias Relacionadas</h3>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-people mb-2" style="font-size: 2rem; color: var(--primary-color);"></i>
+                                        <h6 class="card-title">Clientes</h6>
+                                        <p class="card-text small">Gerencie seus clientes</p>
+                                        <a href="category.html?cat=clientes" class="btn btn-sm btn-outline-primary">Ver artigos</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-link-45deg mb-2" style="font-size: 2rem; color: var(--primary-color);"></i>
+                                        <h6 class="card-title">Conexões</h6>
+                                        <p class="card-text small">Conecte suas plataformas</p>
+                                        <a href="category.html?cat=conexoes" class="btn btn-sm btn-outline-primary">Ver artigos</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card">
+                                    <div class="card-body text-center">
+                                        <i class="bi bi-graph-up mb-2" style="font-size: 2rem; color: var(--primary-color);"></i>
+                                        <h6 class="card-title">Dashboards</h6>
+                                        <p class="card-text small">Analise suas métricas</p>
+                                        <a href="category.html?cat=dashboards" class="btn btn-sm btn-outline-primary">Ver artigos</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Category data
+        const categories = {
+            'primeiros-passos': {
+                title: 'Primeiros Passos',
+                description: 'Configure sua conta e comece a usar a plataforma rapidamente.',
+                icon: 'bi-play-circle',
+                articles: [
+                    {
+                        id: 'configurar-conta',
+                        title: 'Como configurar sua conta pela primeira vez',
+                        description: 'Guia completo para configurar sua conta e fazer o primeiro acesso.',
+                        readTime: '5 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'primeiro-login',
+                        title: 'Fazendo seu primeiro login',
+                        description: 'Aprenda como acessar a plataforma e navegar pela interface.',
+                        readTime: '3 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'tour-plataforma',
+                        title: 'Tour pela plataforma',
+                        description: 'Conheça as principais funcionalidades e onde encontrá-las.',
+                        readTime: '8 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'configuracoes-iniciais',
+                        title: 'Configurações iniciais recomendadas',
+                        description: 'Configure as opções básicas para otimizar sua experiência.',
+                        readTime: '6 min',
+                        difficulty: 'Básico'
+                    }
+                ]
+            },
+            'clientes': {
+                title: 'Gestão de Clientes',
+                description: 'Aprenda a criar, editar e gerenciar seus clientes na plataforma.',
+                icon: 'bi-people',
+                articles: [
+                    {
+                        id: 'criar-cliente',
+                        title: 'Como criar e configurar um novo cliente',
+                        description: 'Passo a passo para adicionar um novo cliente à sua conta.',
+                        readTime: '4 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'editar-cliente',
+                        title: 'Editando informações do cliente',
+                        description: 'Como alterar dados e configurações de clientes existentes.',
+                        readTime: '3 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'organizar-clientes',
+                        title: 'Organizando e categorizando clientes',
+                        description: 'Dicas para manter seus clientes organizados e fáceis de encontrar.',
+                        readTime: '5 min',
+                        difficulty: 'Intermediário'
+                    },
+                    {
+                        id: 'remover-cliente',
+                        title: 'Como remover um cliente',
+                        description: 'Processo seguro para remover clientes e seus dados.',
+                        readTime: '2 min',
+                        difficulty: 'Básico'
+                    }
+                ]
+            },
+            'conexoes': {
+                title: 'Conexões de Plataformas',
+                description: 'Conecte Facebook, Instagram, Google Analytics e outras plataformas.',
+                icon: 'bi-link-45deg',
+                articles: [
+                    {
+                        id: 'conectar-facebook',
+                        title: 'Conectando sua página do Facebook',
+                        description: 'Como autorizar e conectar sua página do Facebook.',
+                        readTime: '3 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'conectar-instagram',
+                        title: 'Conectando sua conta do Instagram',
+                        description: 'Processo para conectar Instagram Business ou Creator.',
+                        readTime: '4 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'conectar-google-analytics',
+                        title: 'Integrando com Google Analytics',
+                        description: 'Configure a conexão com Google Analytics 4.',
+                        readTime: '6 min',
+                        difficulty: 'Intermediário'
+                    },
+                    {
+                        id: 'conectar-linkedin',
+                        title: 'Conectando LinkedIn Business',
+                        description: 'Como conectar sua página empresarial do LinkedIn.',
+                        readTime: '4 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'conectar-youtube',
+                        title: 'Integrando canal do YouTube',
+                        description: 'Conecte seu canal do YouTube para análise de métricas.',
+                        readTime: '5 min',
+                        difficulty: 'Básico'
+                    }
+                ]
+            },
+            'dashboards': {
+                title: 'Dashboards e Métricas',
+                description: 'Visualize métricas, configure intervalos e analise resultados.',
+                icon: 'bi-graph-up',
+                articles: [
+                    {
+                        id: 'dashboard-metricas',
+                        title: 'Entendendo as métricas do dashboard',
+                        description: 'Guia completo sobre todas as métricas disponíveis.',
+                        readTime: '6 min',
+                        difficulty: 'Intermediário'
+                    },
+                    {
+                        id: 'selecionar-periodo',
+                        title: 'Como selecionar períodos de análise',
+                        description: 'Configure intervalos de tempo para suas análises.',
+                        readTime: '3 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'filtrar-cliente',
+                        title: 'Filtrando dados por cliente',
+                        description: 'Como visualizar métricas específicas de cada cliente.',
+                        readTime: '2 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'exportar-relatorios',
+                        title: 'Exportando relatórios',
+                        description: 'Como gerar e baixar relatórios em PDF ou Excel.',
+                        readTime: '4 min',
+                        difficulty: 'Básico'
+                    }
+                ]
+            },
+            'conta': {
+                title: 'Conta e Faturamento',
+                description: 'Gerencie sua conta, planos e informações de faturamento.',
+                icon: 'bi-person-gear',
+                articles: [
+                    {
+                        id: 'alterar-plano',
+                        title: 'Como alterar seu plano',
+                        description: 'Processo para fazer upgrade ou downgrade do seu plano.',
+                        readTime: '3 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'dados-faturamento',
+                        title: 'Atualizando dados de faturamento',
+                        description: 'Como alterar informações de cobrança e cartão.',
+                        readTime: '4 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'historico-pagamentos',
+                        title: 'Visualizando histórico de pagamentos',
+                        description: 'Acesse suas faturas e histórico de transações.',
+                        readTime: '2 min',
+                        difficulty: 'Básico'
+                    },
+                    {
+                        id: 'cancelar-conta',
+                        title: 'Como cancelar sua conta',
+                        description: 'Processo para cancelamento e backup de dados.',
+                        readTime: '5 min',
+                        difficulty: 'Básico'
+                    }
+                ]
+            }
+        };
+
+        // Get category from URL parameter
+        function getCategoryFromURL() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('cat') || 'primeiros-passos';
+        }
+
+        // Load category content
+        function loadCategory() {
+            const categoryKey = getCategoryFromURL();
+            const category = categories[categoryKey];
+            
+            if (!category) {
+                // Default to primeiros-passos if category not found
+                window.location.href = 'category.html?cat=primeiros-passos';
+                return;
+            }
+
+            // Update page title
+            document.title = `${category.title} - ho.ko AI.nalytics`;
+            
+            // Update breadcrumb
+            document.getElementById('categoryName').textContent = category.title;
+            
+            // Update category header
+            document.getElementById('categoryIcon').className = `bi ${category.icon} me-3`;
+            document.getElementById('categoryTitle').textContent = category.title;
+            document.getElementById('categoryDescription').textContent = category.description;
+            
+            // Update active sidebar link
+            document.querySelectorAll('.sidebar .nav-link').forEach(link => {
+                link.classList.remove('active');
+                if (link.href.includes(`cat=${categoryKey}`)) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Load articles
+            const articlesList = document.getElementById('articlesList');
+            articlesList.innerHTML = '';
+            
+            category.articles.forEach(article => {
+                const articleCard = `
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">
+                                    <a href="article.html?id=${article.id}" class="text-decoration-none">
+                                        ${article.title}
+                                    </a>
+                                </h5>
+                                <p class="card-text">${article.description}</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <small class="text-muted">${article.readTime} de leitura</small>
+                                    <span class="badge bg-light text-dark">${article.difficulty}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                articlesList.innerHTML += articleCard;
+            });
+        }
+
+        // Load category when page loads
+        document.addEventListener('DOMContentLoaded', loadCategory);
+    </script>
+</body>
+</html>

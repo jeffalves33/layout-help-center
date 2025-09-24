@@ -1,0 +1,529 @@
+/* ho.ko AI.nalytics Help Center - Elegant & Professional Design */
+
+:root {
+  /* Paleta de cores mais neutra e profissional */
+  --primary-color: #4f46e5;
+  /* Indigo elegante */
+  --secondary-color: #059669;
+  /* Verde profissional */
+  --accent-color: #0ea5e9;
+  /* Azul suave */
+  --success-color: #059669;
+  --info-color: #0ea5e9;
+  --warning-color: #f59e0b;
+  --danger-color: #ef4444;
+  --light-color: #f8fafc;
+  /* Cinza muito claro */
+  --dark-color: #1e293b;
+  /* Cinza escuro elegante */
+  --muted-color: #64748b;
+  /* Cinza médio */
+  --whatsapp-color: #25d366;
+  --gradient-primary: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+  --gradient-secondary: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  --shadow-soft: 0 4px 20px rgba(79, 70, 229, 0.08);
+  --shadow-hover: 0 8px 30px rgba(79, 70, 229, 0.12);
+  --border-color: #e2e8f0;
+}
+
+/* Tipografia mais refinada e legível */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--dark-color);
+  background-color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+/* Navbar mais limpa e profissional */
+.navbar {
+  background: rgba(255, 255, 255, 0.98) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--primary-color) !important;
+}
+
+/* Sidebar com design mais clean e espaçado */
+.sidebar {
+  background: #ffffff;
+  border-right: 1px solid var(--border-color);
+  min-height: calc(100vh - 76px);
+  padding: 2rem 0;
+}
+
+.sidebar .nav-link {
+  color: var(--muted-color);
+  padding: 0.875rem 2rem;
+  border-radius: 0;
+  margin: 0.125rem 0;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  font-size: 0.95rem;
+  border-left: 3px solid transparent;
+}
+
+.sidebar .nav-link:hover {
+  color: var(--primary-color);
+  background-color: rgba(79, 70, 229, 0.04);
+  border-left-color: var(--primary-color);
+}
+
+.sidebar .nav-link.active {
+  background-color: rgba(79, 70, 229, 0.08);
+  color: var(--primary-color);
+  border-left-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.sidebar .nav-link i {
+  margin-right: 0.875rem;
+  width: 18px;
+  font-size: 1rem;
+}
+
+/* Main content com melhor espaçamento e hierarquia */
+.main-content {
+  padding: 2rem 3rem;
+  min-height: calc(100vh - 76px);
+  background-color: #fafbfc;
+}
+
+/* Hero section mais elegante e menos chamativo */
+.hero-section {
+  background: var(--gradient-primary);
+  color: white;
+  padding: 4rem 0;
+  margin-bottom: 3rem;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: -0.025em;
+}
+
+.hero-section p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  font-weight: 400;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Search box mais clean e funcional */
+.search-box {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-box input {
+  padding: 1rem 1.25rem 1rem 3rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+  width: 100%;
+}
+
+.search-box input:focus {
+  outline: none;
+  box-shadow: 0 4px 20px rgba(79, 70, 229, 0.15);
+  background: white;
+}
+
+.search-box i {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted-color);
+  font-size: 1.1rem;
+}
+
+/* Category cards com design mais profissional */
+.category-card {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  height: 100%;
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(79, 70, 229, 0.2);
+}
+
+.category-card .card-body {
+  padding: 2rem;
+  text-align: center;
+}
+
+.category-card i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.category-card h5 {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--dark-color);
+  font-size: 1.125rem;
+}
+
+.category-card p {
+  color: var(--muted-color);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* Article styles mais legíveis e organizados */
+.article-header {
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.article-meta {
+  color: var(--muted-color);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.article-content {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--dark-color);
+}
+
+.article-content h2,
+.article-content h3 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--dark-color);
+  font-weight: 600;
+}
+
+.article-content h2 {
+  font-size: 1.5rem;
+}
+
+.article-content h3 {
+  font-size: 1.25rem;
+}
+
+/* Step list mais clean e organizado */
+.step-list {
+  counter-reset: step-counter;
+  list-style: none;
+  padding: 0;
+}
+
+.step-list li {
+  counter-increment: step-counter;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  position: relative;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.step-list li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  background: var(--primary-color);
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+/* Feedback section mais sutil */
+.feedback-section {
+  background: var(--light-color);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.feedback-section h4 {
+  color: var(--dark-color);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Video cards mais elegantes */
+.video-card {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.video-thumbnail {
+  position: relative;
+  background: var(--gradient-primary);
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-thumbnail i {
+  font-size: 3rem;
+  color: white;
+  opacity: 0.9;
+}
+
+/* Download cards mais profissionais */
+.download-card {
+  border: 2px dashed var(--border-color);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.2s ease;
+  height: 100%;
+  background: white;
+}
+
+.download-card:hover {
+  border-color: var(--primary-color);
+  background: rgba(79, 70, 229, 0.02);
+}
+
+.download-card i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+/* WhatsApp button mais discreto */
+.whatsapp-float {
+  position: fixed;
+  width: 56px;
+  height: 56px;
+  bottom: 24px;
+  right: 24px;
+  background: var(--whatsapp-color);
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 1.4rem;
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+  z-index: 1000;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.whatsapp-float:hover {
+  background-color: #128c7e;
+  color: white;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+/* Breadcrumb mais clean */
+.breadcrumb {
+  background: white;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  font-size: 0.9rem;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+  content: "›";
+  color: var(--muted-color);
+}
+
+.breadcrumb-item.active {
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+/* FAQ Accordion mais elegante */
+.accordion-button {
+  font-weight: 500;
+  padding: 1.25rem 1.5rem;
+  background: white;
+  border: 1px solid var(--border-color);
+  color: var(--dark-color);
+  font-size: 1rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background: rgba(79, 70, 229, 0.04);
+  color: var(--primary-color);
+  border-color: rgba(79, 70, 229, 0.2);
+}
+
+.accordion-body {
+  background: white;
+  padding: 1.5rem;
+  color: var(--muted-color);
+  line-height: 1.6;
+}
+
+/* Contact form mais profissional */
+.contact-form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-color);
+}
+
+.form-control {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  transition: all 0.2s ease;
+  background: white;
+  font-size: 0.95rem;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+  background: white;
+}
+
+.btn-primary {
+  background: var(--primary-color);
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+  background: #3730a3;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+/* Responsive design melhorado */
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 76px;
+    left: -100%;
+    width: 280px;
+    height: calc(100vh - 76px);
+    z-index: 1050;
+    transition: left 0.3s ease;
+    background: white;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .sidebar.show {
+    left: 0;
+  }
+
+  .main-content {
+    padding: 1.5rem;
+  }
+
+  .hero-section {
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+    font-size: 1.2rem;
+  }
+}
+
+/* Utility classes mais úteis */
+.text-muted-custom {
+  color: var(--muted-color) !important;
+}
+
+.border-start-primary {
+  border-left: 3px solid var(--primary-color) !important;
+}
+
+.bg-light-custom {
+  background: var(--light-color) !important;
+}
+
+.card-modern {
+  background: white;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--dark-color);
+  margin-bottom: 1.5rem;
+}
+
+.text-primary-custom {
+  color: var(--primary-color) !important;
+}

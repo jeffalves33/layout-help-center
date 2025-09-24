@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Ajuda - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link active" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Categories Section -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-play-circle"></i>
+                                    <h5 class="card-title">Primeiros Passos</h5>
+                                    <p class="card-text">Configure sua conta e comece a usar a plataforma rapidamente.</p>
+                                    <a href="category.html?cat=primeiros-passos" class="btn btn-outline-primary">Ver artigos</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-people"></i>
+                                    <h5 class="card-title">Gestão de Clientes</h5>
+                                    <p class="card-text">Aprenda a criar, editar e gerenciar seus clientes na plataforma.</p>
+                                    <a href="category.html?cat=clientes" class="btn btn-outline-primary">Ver artigos</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-link-45deg"></i>
+                                    <h5 class="card-title">Conexões</h5>
+                                    <p class="card-text">Conecte Facebook, Instagram, Google Analytics e outras plataformas.</p>
+                                    <a href="category.html?cat=conexoes" class="btn btn-outline-primary">Ver artigos</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-graph-up"></i>
+                                    <h5 class="card-title">Dashboards</h5>
+                                    <p class="card-text">Visualize métricas, configure intervalos e analise resultados.</p>
+                                    <a href="category.html?cat=dashboards" class="btn btn-outline-primary">Ver artigos</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-download"></i>
+                                    <h5 class="card-title">Downloads</h5>
+                                    <p class="card-text">Baixe modelos, formulários e documentos úteis.</p>
+                                    <a href="forms.html" class="btn btn-outline-primary">Ver downloads</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card category-card h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-headset"></i>
+                                    <h5 class="card-title">Suporte</h5>
+                                    <p class="card-text">Entre em contato conosco para ajuda personalizada.</p>
+                                    <a href="contact.html" class="btn btn-outline-primary">Falar conosco</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Popular Articles -->
+                    <div class="mb-5">
+                        <h2 class="mb-4">Artigos Populares</h2>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            <a href="article.html?id=configurar-conta" class="text-decoration-none">
+                                                Como configurar sua conta pela primeira vez
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted">Primeiros Passos • 5 min de leitura</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            <a href="article.html?id=conectar-facebook" class="text-decoration-none">
+                                                Conectando sua página do Facebook
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted">Conexões • 3 min de leitura</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            <a href="article.html?id=criar-cliente" class="text-decoration-none">
+                                                Como criar e configurar um novo cliente
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted">Clientes • 4 min de leitura</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            <a href="article.html?id=dashboard-metricas" class="text-decoration-none">
+                                                Entendendo as métricas do dashboard
+                                            </a>
+                                        </h6>
+                                        <small class="text-muted">Dashboards • 6 min de leitura</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Section -->
+                    <div class="mb-5">
+                        <h2 class="mb-4">Perguntas Frequentes</h2>
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
+                                        Como faço para conectar minha conta do Google Analytics?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Para conectar sua conta do Google Analytics, acesse a seção "Conexões" no menu lateral, clique em "Google Analytics" e siga o processo de autorização. Você precisará fazer login na sua conta Google e autorizar o acesso aos dados.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                        Posso gerenciar múltiplos clientes na mesma conta?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Sim! O ho.ko AI.nalytics foi desenvolvido para agências e profissionais que gerenciam múltiplos clientes. Você pode adicionar quantos clientes precisar e alternar entre eles facilmente no dashboard.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                        Como altero o período de análise dos relatórios?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        No dashboard principal, você encontrará um seletor de período no canto superior direito. Clique nele para escolher entre períodos pré-definidos (últimos 7 dias, 30 dias, etc.) ou definir um período personalizado.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

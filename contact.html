@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suporte - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link active" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Page Header -->
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-headset me-3" style="font-size: 2.5rem; color: var(--primary-color);"></i>
+                        <div>
+                            <h1 class="mb-1">Suporte</h1>
+                            <p class="text-muted mb-0">Entre em contato conosco para ajuda personalizada</p>
+                        </div>
+                    </div>
+
+                    <!-- Support Options -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-whatsapp text-success mb-3" style="font-size: 3rem;"></i>
+                                    <h5 class="card-title">WhatsApp</h5>
+                                    <p class="card-text">Resposta rápida via WhatsApp</p>
+                                    <p class="text-muted small">Seg-Sex: 9h às 18h</p>
+                                    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="btn btn-success" target="_blank">
+                                        <i class="bi bi-whatsapp me-2"></i>Falar Agora
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-envelope text-primary mb-3" style="font-size: 3rem;"></i>
+                                    <h5 class="card-title">Email</h5>
+                                    <p class="card-text">Suporte detalhado por email</p>
+                                    <p class="text-muted small">Resposta em até 24h</p>
+                                    <a href="mailto:suporte@hoko-analytics.com" class="btn btn-primary">
+                                        <i class="bi bi-envelope me-2"></i>Enviar Email
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="card text-center h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-calendar-check text-info mb-3" style="font-size: 3rem;"></i>
+                                    <h5 class="card-title">Reunião</h5>
+                                    <p class="card-text">Agende uma call personalizada</p>
+                                    <p class="text-muted small">30 min de consultoria</p>
+                                    <button class="btn btn-info" onclick="scheduleCall()">
+                                        <i class="bi bi-calendar-plus me-2"></i>Agendar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <div class="contact-form">
+                                <h3 class="mb-4">Envie sua Mensagem</h3>
+                                <form id="contactForm">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label for="firstName" class="form-label">Nome *</label>
+                                            <input type="text" class="form-control" id="firstName" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="lastName" class="form-label">Sobrenome *</label>
+                                            <input type="text" class="form-control" id="lastName" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email *</label>
+                                            <input type="email" class="form-control" id="email" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="phone" class="form-label">Telefone</label>
+                                            <input type="tel" class="form-control" id="phone">
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="company" class="form-label">Empresa</label>
+                                            <input type="text" class="form-control" id="company">
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="subject" class="form-label">Assunto *</label>
+                                            <select class="form-select" id="subject" required>
+                                                <option value="">Selecione um assunto</option>
+                                                <option value="technical">Problema Técnico</option>
+                                                <option value="billing">Faturamento</option>
+                                                <option value="feature">Solicitação de Funcionalidade</option>
+                                                <option value="integration">Ajuda com Integração</option>
+                                                <option value="training">Treinamento</option>
+                                                <option value="other">Outro</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="priority" class="form-label">Prioridade</label>
+                                            <select class="form-select" id="priority">
+                                                <option value="low">Baixa</option>
+                                                <option value="medium" selected>Média</option>
+                                                <option value="high">Alta</option>
+                                                <option value="urgent">Urgente</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="message" class="form-label">Mensagem *</label>
+                                            <textarea class="form-control" id="message" rows="5" placeholder="Descreva detalhadamente sua dúvida ou problema..." required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="newsletter">
+                                                <label class="form-check-label" for="newsletter">
+                                                    Quero receber dicas e novidades por email
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-primary btn-lg">
+                                                <i class="bi bi-send me-2"></i>Enviar Mensagem
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <!-- FAQ Quick Links -->
+                            <div class="card mb-4">
+                                <div class="card-header">
+                                    <h5 class="mb-0">
+                                        <i class="bi bi-question-circle me-2"></i>
+                                        Perguntas Frequentes
+                                    </h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="list-group list-group-flush">
+                                        <a href="index.html#faq1" class="list-group-item list-group-item-action">
+                                            Como conectar Google Analytics?
+                                        </a>
+                                        <a href="index.html#faq2" class="list-group-item list-group-item-action">
+                                            Posso gerenciar múltiplos clientes?
+                                        </a>
+                                        <a href="index.html#faq3" class="list-group-item list-group-item-action">
+                                            Como alterar período dos relatórios?
+                                        </a>
+                                    </div>
+                                    <div class="mt-3">
+                                        <a href="index.html#faqAccordion" class="btn btn-outline-primary btn-sm">
+                                            Ver todas as FAQs
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Contact Info -->
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="mb-0">
+                                        <i class="bi bi-info-circle me-2"></i>
+                                        Informações de Contato
+                                    </h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="mb-3">
+                                        <strong>Email:</strong><br>
+                                        <a href="mailto:suporte@hoko-analytics.com">suporte@hoko-analytics.com</a>
+                                    </div>
+                                    <div class="mb-3">
+                                        <strong>WhatsApp:</strong><br>
+                                        <a href="https://wa.me/5511999999999" target="_blank">+55 11 99999-9999</a>
+                                    </div>
+                                    <div class="mb-3">
+                                        <strong>Horário de Atendimento:</strong><br>
+                                        Segunda a Sexta: 9h às 18h<br>
+                                        <small class="text-muted">Horário de Brasília</small>
+                                    </div>
+                                    <div>
+                                        <strong>Tempo de Resposta:</strong><br>
+                                        WhatsApp: Imediato<br>
+                                        Email: Até 24 horas<br>
+                                        <small class="text-muted">Em dias úteis</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="successModalLabel">
+                        <i class="bi bi-check-circle text-success me-2"></i>
+                        Mensagem Enviada!
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Sua mensagem foi enviada com sucesso!</p>
+                    <p class="text-muted mb-0">Nossa equipe entrará em contato em breve. Você receberá uma confirmação por email.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Handle contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                firstName: document.getElementById('firstName').value,
+                lastName: document.getElementById('lastName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                company: document.getElementById('company').value,
+                subject: document.getElementById('subject').value,
+                priority: document.getElementById('priority').value,
+                message: document.getElementById('message').value,
+                newsletter: document.getElementById('newsletter').checked
+            };
+            
+            // Validate required fields
+            if (!formData.firstName || !formData.lastName || !formData.email || !formData.subject || !formData.message) {
+                alert('Por favor, preencha todos os campos obrigatórios.');
+                return;
+            }
+            
+            // In a real implementation, you would send this data to your backend
+            console.log('Form submitted:', formData);
+            
+            // Show success modal
+            const modal = new bootstrap.Modal(document.getElementById('successModal'));
+            modal.show();
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Schedule call function
+        function scheduleCall() {
+            // In a real implementation, this would open a calendar booking system
+            alert('Funcionalidade de agendamento será implementada em breve. Por enquanto, entre em contato via WhatsApp ou email para agendar sua reunião.');
+        }
+
+        // Add form validation styling
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contactForm');
+            const inputs = form.querySelectorAll('input[required], select[required], textarea[required]');
+            
+            inputs.forEach(input => {
+                input.addEventListener('blur', function() {
+                    if (this.value.trim() === '') {
+                        this.classList.add('is-invalid');
+                    } else {
+                        this.classList.remove('is-invalid');
+                        this.classList.add('is-valid');
+                    }
+                });
+                
+                input.addEventListener('input', function() {
+                    if (this.classList.contains('is-invalid') && this.value.trim() !== '') {
+                        this.classList.remove('is-invalid');
+                        this.classList.add('is-valid');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

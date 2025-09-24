@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelos e Formulários - ho.ko AI.nalytics</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="help.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-graph-up-arrow me-2"></i>
+                ho.ko AI.nalytics
+            </a>
+            
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-0">
+                <div class="offcanvas-lg offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+                    <div class="offcanvas-header d-lg-none">
+                        <h5 class="offcanvas-title" id="sidebarLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body p-0">
+                        <nav class="nav flex-column">
+                            <a class="nav-link" href="index.html">
+                                <i class="bi bi-house"></i>Início
+                            </a>
+                            <a class="nav-link" href="category.html?cat=primeiros-passos">
+                                <i class="bi bi-play-circle"></i>Primeiros Passos
+                            </a>
+                            <a class="nav-link" href="category.html?cat=clientes">
+                                <i class="bi bi-people"></i>Clientes
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conexoes">
+                                <i class="bi bi-link-45deg"></i>Conexões de Plataformas
+                            </a>
+                            <a class="nav-link" href="category.html?cat=dashboards">
+                                <i class="bi bi-graph-up"></i>Dashboards e Métricas
+                            </a>
+                            <a class="nav-link active" href="forms.html">
+                                <i class="bi bi-download"></i>Modelos e Formulários
+                            </a>
+                            <a class="nav-link" href="videos.html">
+                                <i class="bi bi-play-btn"></i>Tutoriais em Vídeo
+                            </a>
+                            <a class="nav-link" href="category.html?cat=conta">
+                                <i class="bi bi-person-gear"></i>Conta e Faturamento
+                            </a>
+                            <a class="nav-link" href="contact.html">
+                                <i class="bi bi-headset"></i>Suporte
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10">
+                <div class="main-content">
+                    <!-- Page Header -->
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="bi bi-download me-3" style="font-size: 2.5rem; color: var(--primary-color);"></i>
+                        <div>
+                            <h1 class="mb-1">Modelos e Formulários</h1>
+                            <p class="text-muted mb-0">Baixe modelos prontos para otimizar seu trabalho</p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="row g-3 mb-5">
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-pdf text-danger mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="card-title">12</h5>
+                                    <p class="card-text small text-muted">Modelos PDF</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-excel text-success mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="card-title">8</h5>
+                                    <p class="card-text small text-muted">Planilhas Excel</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-word text-primary mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="card-title">6</h5>
+                                    <p class="card-text small text-muted">Documentos Word</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="card text-center">
+                                <div class="card-body">
+                                    <i class="bi bi-file-earmark-text text-warning mb-2" style="font-size: 2rem;"></i>
+                                    <h5 class="card-title">4</h5>
+                                    <p class="card-text small text-muted">Templates CSV</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="mb-5">
+                        <h2 class="mb-4">Categorias de Downloads</h2>
+                        
+                        <!-- Relatórios e Análises -->
+                        <div class="mb-5">
+                            <h3 class="mb-3">
+                                <i class="bi bi-graph-up me-2 text-primary"></i>
+                                Relatórios e Análises
+                            </h3>
+                            <div class="row g-4">
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-pdf text-danger"></i>
+                                            <h5 class="card-title">Modelo de Relatório Mensal</h5>
+                                            <p class="card-text">Template completo para relatórios mensais de performance com gráficos e métricas.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">PDF • 2.3 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('relatorio-mensal.pdf')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-excel text-success"></i>
+                                            <h5 class="card-title">Planilha de KPIs</h5>
+                                            <p class="card-text">Planilha Excel com fórmulas prontas para calcular principais KPIs de marketing digital.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">XLSX • 1.8 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('planilha-kpis.xlsx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-pdf text-danger"></i>
+                                            <h5 class="card-title">Dashboard Executivo</h5>
+                                            <p class="card-text">Modelo de dashboard executivo com principais métricas para apresentações.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">PDF • 1.5 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('dashboard-executivo.pdf')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Planejamento e Estratégia -->
+                        <div class="mb-5">
+                            <h3 class="mb-3">
+                                <i class="bi bi-calendar-check me-2 text-success"></i>
+                                Planejamento e Estratégia
+                            </h3>
+                            <div class="row g-4">
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-word text-primary"></i>
+                                            <h5 class="card-title">Plano de Marketing Digital</h5>
+                                            <p class="card-text">Template completo para criar um plano de marketing digital estruturado.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">DOCX • 890 KB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('plano-marketing.docx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-excel text-success"></i>
+                                            <h5 class="card-title">Calendário Editorial</h5>
+                                            <p class="card-text">Planilha para organizar e planejar conteúdo para redes sociais e blog.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">XLSX • 1.2 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('calendario-editorial.xlsx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-pdf text-danger"></i>
+                                            <h5 class="card-title">Checklist de Campanha</h5>
+                                            <p class="card-text">Lista de verificação completa para lançamento de campanhas de marketing.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">PDF • 650 KB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('checklist-campanha.pdf')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Gestão de Clientes -->
+                        <div class="mb-5">
+                            <h3 class="mb-3">
+                                <i class="bi bi-people me-2 text-info"></i>
+                                Gestão de Clientes
+                            </h3>
+                            <div class="row g-4">
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-word text-primary"></i>
+                                            <h5 class="card-title">Contrato de Serviços</h5>
+                                            <p class="card-text">Modelo de contrato para serviços de marketing digital e análise de dados.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">DOCX • 1.1 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('contrato-servicos.docx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-text text-warning"></i>
+                                            <h5 class="card-title">Template de Briefing</h5>
+                                            <p class="card-text">Formulário estruturado para coletar informações dos clientes.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">CSV • 45 KB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('template-briefing.csv')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-excel text-success"></i>
+                                            <h5 class="card-title">Controle de Projetos</h5>
+                                            <p class="card-text">Planilha para acompanhar projetos, prazos e entregas dos clientes.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">XLSX • 980 KB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('controle-projetos.xlsx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Configuração e Setup -->
+                        <div class="mb-5">
+                            <h3 class="mb-3">
+                                <i class="bi bi-gear me-2 text-secondary"></i>
+                                Configuração e Setup
+                            </h3>
+                            <div class="row g-4">
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-pdf text-danger"></i>
+                                            <h5 class="card-title">Guia de Configuração</h5>
+                                            <p class="card-text">Manual completo para configurar todas as integrações da plataforma.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">PDF • 3.2 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('guia-configuracao.pdf')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-text text-warning"></i>
+                                            <h5 class="card-title">Lista de Verificação</h5>
+                                            <p class="card-text">Checklist para verificar se todas as configurações estão corretas.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">CSV • 28 KB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('checklist-setup.csv')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card download-card h-100">
+                                        <div class="card-body">
+                                            <i class="bi bi-file-earmark-word text-primary"></i>
+                                            <h5 class="card-title">Troubleshooting</h5>
+                                            <p class="card-text">Guia de solução de problemas comuns e suas resoluções.</p>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <small class="text-muted">DOCX • 1.4 MB</small>
+                                                <button class="btn btn-primary btn-sm" onclick="downloadFile('troubleshooting.docx')">
+                                                    <i class="bi bi-download me-1"></i>Baixar
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Download Instructions -->
+                    <div class="alert alert-info">
+                        <h5 class="alert-heading">
+                            <i class="bi bi-info-circle me-2"></i>
+                            Como usar os modelos
+                        </h5>
+                        <p class="mb-2">Todos os modelos são totalmente editáveis e podem ser personalizados conforme suas necessidades:</p>
+                        <ul class="mb-0">
+                            <li><strong>PDFs:</strong> Use para apresentações e relatórios finais</li>
+                            <li><strong>Excel/CSV:</strong> Personalize fórmulas e adicione seus dados</li>
+                            <li><strong>Word:</strong> Edite textos e adapte para sua marca</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Download Success Modal -->
+    <div class="modal fade" id="downloadModal" tabindex="-1" aria-labelledby="downloadModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="downloadModalLabel">
+                        <i class="bi bi-check-circle text-success me-2"></i>
+                        Download Iniciado
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Seu download foi iniciado com sucesso!</p>
+                    <p class="text-muted mb-0">O arquivo <strong id="downloadFileName"></strong> está sendo baixado para seu computador.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Entendi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Preciso de ajuda com o ho.ko AI.nalytics" class="whatsapp-float" target="_blank" aria-label="Falar no WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Download file function
+        function downloadFile(filename) {
+            // Show download modal
+            document.getElementById('downloadFileName').textContent = filename;
+            const modal = new bootstrap.Modal(document.getElementById('downloadModal'));
+            modal.show();
+            
+            // In a real implementation, you would trigger the actual file download here
+            // For demonstration purposes, we just show the modal
+            console.log(`Downloading file: ${filename}`);
+            
+            // Simulate download tracking
+            // You could send analytics data here
+        }
+
+        // Add hover effects to download cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const downloadCards = document.querySelectorAll('.download-card');
+            
+            downloadCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                    this.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.12)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                    this.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.08)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
